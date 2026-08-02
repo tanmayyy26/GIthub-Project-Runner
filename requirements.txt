@@ -1,0 +1,10 @@
+# AI Sandbox GitHub Runner - Dependencies (Stage 1 & 2)
+
+# Official Python MCP SDK including FastMCP server framework
+mcp>=1.0.0,<2.0.0
+
+# HTTP client for GitHub REST & Git Trees API
+httpx>=0.27.0
+
+# Automated testing
+pytest>=8.0.0
